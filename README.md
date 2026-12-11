@@ -50,7 +50,7 @@ Built with React, TypeScript, Vite and Tailwind CSS, exported from Figma Make. S
 
 Group B, CT026-3-2-HCI Human Computer Interaction, Asia Pacific University of Technology & Innovation
 
-- Abdelrahman Ibrahim Mohamed Khairat Ibrahim Saleh (user analysis lead)
-- Seifeldin Hosam Mohamed Abdelkarim Gaber (usability goals lead)
-- Omar Ali Abdalla Ali Misbah (design and prototype lead)
-- Maia Mohamed Ahmed Taha Elbanna (evaluation lead)
+- Abdelrahman Ibrahim Mohamed Khairat Ibrahim Saleh
+- Seifeldin Hosam Mohamed Abdelkarim Gaber
+- Omar Ali Abdalla Ali Misbah
+- Maia Mohamed Ahmed Taha Elbanna
